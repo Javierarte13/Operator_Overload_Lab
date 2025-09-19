@@ -1,7 +1,7 @@
 //
-// Created by Christopher Vaughn
-// Date: 9/15/25
-// Project: 272 Forking & Overloading Exercise
+// Javier Arteaga
+// Date: 9/18/25
+// MCSCI-272
 //
 #include "ServiceAccount.h"
 #include <iostream>
@@ -123,5 +123,15 @@ bool operator>(const ServiceAccount& a, const ServiceAccount& b) {
     return a.getBalance() > b.getBalance();
 }
 
-
+/**
+ * @brief Less-than Operator implementation
+ * @param a Left-hand ServiceAccount
+ * @param b Right-hand ServiceAccount
+ * @return true if account 'a' has a less balance than account 'b', false otherwise
+ *
+ * Note: Comparison is based solely on account balance, not identifier or password
+ */
+bool operator<(const ServiceAccount& a, const ServiceAccount& b) {
+    return a.getBalance() < b.getBalance();
+}
 

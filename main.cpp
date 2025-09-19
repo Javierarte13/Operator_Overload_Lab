@@ -1,7 +1,7 @@
 //
-// Created by Christopher Vaughn
-// Date: 9/15/25
-//Project: 272 Forking & Overloading Exercise
+// Javier Arteaga
+// Date: 9/18/25
+// MCSCI-272
 //
 #include <iostream>
 #include "ServiceAccount.h"
@@ -38,6 +38,12 @@ int main() {
         std::cout << "Account a has more money" << std::endl;
     else
         std::cout << "Account b has more money" << std::endl;
+
+    // testing the operation a is less than the value of b
+    if (a < b)
+        std::cout << "Account a has less money" << std::endl;
+    else
+        std::cout << "Account b has less money" << std::endl;
     
     return 0;  // Indicate successful program execution
 }

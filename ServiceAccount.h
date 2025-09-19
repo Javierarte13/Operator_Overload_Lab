@@ -1,7 +1,7 @@
 //
-// Created by Christopher Vaughn
-// Date: 9/15/25
-// Project: 272 Forking & Overloading Exercise
+// Javier Arteaga
+// Date: 9/18/25
+// MCSCI-272
 //
 
 #ifndef CPSC272_OPERATOR_OVERLOADING_STARTER_SERVICEACCOUNT_H
@@ -94,5 +94,14 @@ bool operator==(const ServiceAccount&, const ServiceAccount&);
  * @note Comparison is based solely on account balance
  */
 bool operator>(const ServiceAccount&, const ServiceAccount&);
+
+/**
+ * @brief Less-than operator overload for ServiceAccount objects
+ * @param lhs Left-hand side ServiceAccount object
+ * @param rhs Right-hand side ServiceAccount object
+ * @return true if left account has Less balance than right account, false otherwise
+ * @note Comparison is based solely on account balance
+ */
+bool operator<(const ServiceAccount&, const ServiceAccount&);
 
 #endif //CPSC272_OPERATOR_OVERLOADING_STARTER_SERVICEACCOUNT_H
